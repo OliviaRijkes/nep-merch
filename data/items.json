@@ -1,0 +1,133 @@
+[
+    {
+        "name": "Eevia plushy with pocket",
+        "description": [
+            "This plushy, handmade by Eevia, was originally designed and made as a gift for Pika",
+            "It has a conveniantly placed pocket that can hold something the size of a big can or watterbottle"
+        ],
+        "variants": {
+            "expression": [
+                {
+                    "name": "smiling",
+                    "description": "smile :3"
+                },
+                {
+                    "name": "neutral",
+                    "description": "resting cute face"
+                },
+                {
+                    "name": "loving",
+                    "description": "Ahw she loves you"
+                },
+                {
+                    "name": "judging",
+                    "description": "What the fuck did you do"
+                },
+                {
+                    "name": "sleeping",
+                    "description": "sweepy uwu"
+                },
+                {
+                    "name": "excited",
+                    "description": "Yippie"
+                },
+                {
+                    "name": "yearning",
+                    "description": "the face she sometimes makes when Pika is arround"
+                },
+                {
+                    "name": "winking",
+                    "description": "wink!"
+                },
+                {
+                    "name": "sad",
+                    "description": "what did you do to make her sad"
+                },
+                {
+                    "name": "bored",
+                    "description": "She got not much to do"
+                },
+                {
+                    "name": "silly",
+                    "description": "silly goober"
+                },
+                {
+                    "name": "surprised",
+                    "description": "bwoaah!!"
+                }
+            ],
+            "outfit": [
+                {
+                    "name": "default",
+                    "description": "The original outfit ready for the cold"
+                },
+                {
+                    "name": "casual",
+                    "description": "Warm, cute and cozy"
+                },
+                {
+                    "name": "swimsuit",
+                    "description": "She is ready to dive into the pool or relax on the beach"
+                },
+                {
+                    "name": "adventurous",
+                    "description": "The fit to be prepared to hike and adventure out"
+                },
+                {
+                    "name": "homewear",
+                    "description": "Cozy with her big shirt ready for Pika's attention and gaming sessions"
+                },
+                {
+                    "name": "sailor uniform",
+                    "description": "This girl can do an anime"
+                },
+                {
+                    "name": "school uniform",
+                    "description": "She likes to replicate this classic fit"
+                },
+                {
+                    "name": "none",
+                    "description": "Perfect for your own customization"
+                },
+                {
+                    "name": "dnd",
+                    "description": "She is cute, but also has a dagger"
+                },
+                {
+                    "name": "eevee onesie",
+                    "description": "She already got the ears and tail"
+                },
+                {
+                    "name": "pikachu onesie",
+                    "description": "A bit hard to fit her tail inside"
+                },
+                {
+                    "name": "sylveon",
+                    "description": "She would not mind becoming a sylveon for Pika if she could"
+                },
+                {
+                    "name": "vaporeon",
+                    "description": "fishy"
+                },
+                {
+                    "name": "vulpix",
+                    "description": "firefox installed"
+                },
+                {
+                    "name": "alolan vulpix",
+                    "description": "snowpix"
+                }
+            ],
+            "special": [
+                {
+                    "name": "shiny",
+                    "description": "omg, a shiny eevia appeared"
+                },
+                {
+                    "name": "shiny outfit",
+                    "description": "Ooh, a different colored outfit"
+                }
+            ]
+        }
+    }
+]

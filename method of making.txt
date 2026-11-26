@@ -1,0 +1,4 @@
+snel ideeen bedenken over hoe je dingen en items wilt showen, maak de storyboard
+maak de site
+
+maak accessable for funsies with aria, aria-live(eevia comment)
